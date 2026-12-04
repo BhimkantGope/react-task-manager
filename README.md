@@ -1,12 +1,12 @@
-# 📝 To-Do List App
+# 📝 react-task-manager
 
-A simple, responsive, and interactive To-Do List web application built using **HTML, CSS, and JavaScript**.
+A simple, responsive, and interactive react-task-manager web application built using **HTML, CSS, and JavaScript**.
 
 This application helps users manage their daily tasks by adding, editing, completing, and deleting tasks. It uses browser **Local Storage** to preserve tasks even after refreshing the page.
 
 > Built as a learning project to practice JavaScript fundamentals, DOM manipulation, event handling, and browser storage.
 
-🔗 **GitHub Repository:** [To-Do List App](https://github.com/BhimkantGope/to-do-list-app)
+🔗 **GitHub Repository:** [React Task Manager](https://github.com/BhimkantGope/react-task-manager)
 
 ---
 
@@ -43,7 +43,7 @@ Add screenshots of your actual application in the `images/` folder.
 
 | Application Interface | Task Management |
 |---|---|
-| ![To-Do List Interface](images/todo-home.png) | ![Task Management](images/todo-tasks.png) |
+| ![React Task Manager Interface](images/todo-home.png) | ![Task Management](images/todo-tasks.png) |
 
 > Replace the screenshot paths with your actual image filenames.
 
@@ -52,7 +52,7 @@ Add screenshots of your actual application in the `images/` folder.
 ## 📂 Project Structure
 
 ```text
-to-do-list-app/
+react-task-manager/
 │
 ├── images/
 │   └──              # Application images and assets
@@ -80,13 +80,13 @@ Follow these steps to run the project on your local machine.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/BhimkantGope/to-do-list-app.git
+git clone https://github.com/BhimkantGope/react-task-manager.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd to-do-list-app
+cd react-task-manager
 ```
 
 ### 3. Open the project
